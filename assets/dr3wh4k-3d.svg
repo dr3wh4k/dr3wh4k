@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title description">
-  <title id="title">Andreu · Ciberseguridad y CTF</title>
-  <desc id="description">Cabecera abstracta en violeta eléctrico y frambuesa, con ondas y destellos animados.</desc>
+  <title id="title">dr3wh4k · Ciberseguridad y CTF</title>
+  <desc id="description">dr3wh4k en letras tridimensionales sobre ondas animadas en violeta eléctrico y frambuesa.</desc>
   <defs>
+    <linearGradient id="wordmark-face" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fffaff"/>
+      <stop offset=".50" stop-color="#f8e6ff"/>
+      <stop offset="1" stop-color="#ddabff"/>
+    </linearGradient>
+    <filter id="wordmark-shadow" x="-.18" y="-.45" width="1.36" height="2.1" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <text id="wordmark" x="491" y="185" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="124" font-weight="850" letter-spacing="-6">dr3wh4k</text>
     <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
       <stop stop-color="#361185"/>
       <stop offset=".48" stop-color="#6318b5"/>
@@ -45,11 +54,19 @@
       <circle cx="850" cy="57" r="3" opacity=".8"/>
       <circle cx="884" cy="267" r="4" opacity=".8"/>
     </g>
-    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-      <rect x="69" y="71" width="126" height="34" rx="17" fill="#24084b" fill-opacity=".72"/>
-      <text x="132" y="94" fill="#f3d9ff" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="1">@dr3wh4k</text>
-      <text x="63" y="207" fill="#fff6ff" font-size="105" font-weight="800" letter-spacing="-5">Andreu</text>
-      <text x="70" y="259" fill="#fff1fb" font-size="27" font-weight="550">Ciberseguridad y CTF</text>
+    <g>
+      <use href="#wordmark" x="20" y="24" fill="#25052f" opacity=".8" filter="url(#wordmark-shadow)"/>
+      <use href="#wordmark" x="18" y="18" fill="#4b0d61" stroke="#4b0d61" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="16" y="16" fill="#58106b" stroke="#58106b" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="14" y="14" fill="#691476" stroke="#691476" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="12" y="12" fill="#781981" stroke="#781981" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="10" y="10" fill="#8a218d" stroke="#8a218d" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="8" y="8" fill="#9b299b" stroke="#9b299b" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="6" y="6" fill="#ad30a9" stroke="#ad30a9" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="4" y="4" fill="#bf39b6" stroke="#bf39b6" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" x="2" y="2" fill="#d447c5" stroke="#d447c5" stroke-width="2.6" stroke-linejoin="round"/>
+      <use href="#wordmark" fill="url(#wordmark-face)" stroke="#fff1ff" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke fill"/>
+      <text x="500" y="251" text-anchor="middle" fill="#fff1fb" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="550">Ciberseguridad y CTF</text>
     </g>
   </g>
 </svg>
