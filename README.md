@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Andreu · Ciberseguridad y CTF">
+  <img src="./assets/andreu-banner.svg" width="100%" alt="Andreu · Ciberseguridad y CTF">
 </p>
 
 <p align="center">
