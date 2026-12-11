@@ -1,100 +1,58 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B00,100:0D1117&height=180&section=header&text=dr3wh4k&fontSize=60&fontColor=00FF41&animation=fadeIn&fontAlignY=38" width="100%" alt="" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=root%40dr3wh4k%3A~%23+whoami;Cybersecurity+Student+%F0%9F%94%92;CTF+Player+%26+Pentester+in+training;Breaking+things+to+learn+how+to+defend+them" alt="Ciberseguridad, CTF y pentesting en formación" />
-
-</div>
-
-<br>
-
-```
-┌──(dr3wh4k㉿kali)-[~]
-└─$ whoami
-```
-
-<h1 align="center">dr3wh4k</h1>
-
-
-
 <p align="center">
-<code>&gt; cybersecurity student | CTF player | building things &amp; breaking things</code>
-</p>
-
-<br>
-
----
-
-## `$ cat about.txt`
-
-Estudiante de ciberseguridad enfocado en pentesting y CTFs.
-Me gusta entender cómo se rompen los sistemas para aprender a defenderlos.
-Documento mis writeups y proyectos aquí mismo.
-
----
-
-## `$ ls skills/ -la`
-
-<p align="center">
-  <b>Lenguajes</b><br>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/-C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="./assets/banner.svg" width="100%" alt="dr3wh4k · Ciberseguridad, CTF y desarrollo">
 </p>
 
 <p align="center">
-  <b>Herramientas de Pentesting</b><br>
-  <img src="https://img.shields.io/badge/-Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/-Nmap-000000?style=for-the-badge&logo=nmap&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/-Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <a href="https://dr3wh4k.github.io/"><img src="https://img.shields.io/badge/Portfolio-7D35D6?style=for-the-badge&amp;labelColor=1B102A" alt="Portfolio"></a>
+  <a href="https://tryhackme.com/p/dr3wh4k"><img src="https://img.shields.io/badge/TryHackMe-C91F52?style=for-the-badge&amp;labelColor=1B102A&amp;logo=tryhackme&amp;logoColor=white" alt="TryHackMe"></a>
+  <a href="https://www.linkedin.com/in/andreusanchezferre/"><img src="https://img.shields.io/badge/LinkedIn-7D35D6?style=for-the-badge&amp;labelColor=1B102A" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
-  <b>Sistemas &amp; Plataformas</b><br>
-  <img src="https://img.shields.io/badge/-Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <a href="#proyectos">Proyectos</a> ·
+  <a href="#actividad-en-github">Estadísticas</a> ·
+  <a href="#serpiente-de-contribuciones">Serpiente</a> ·
+  <a href="#herramientas">Herramientas</a>
 </p>
 
----
+## Sobre mí
 
-## `$ ./connect.sh`
+Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF, y publico writeups para documentar lo aprendido. Me interesa entender cómo fallan los sistemas para aprender a defenderlos.
+
+## Proyectos
+
+| Proyecto | Qué encontrarás |
+| --- | --- |
+| **[CTF-writeups](https://github.com/dr3wh4k/CTF-writeups)** | Resoluciones y notas de máquinas y retos de TryHackMe, Hack The Box y otras plataformas. |
+| **[OSINT Exposure Score](https://github.com/dr3wh4k/OSINT-Exposure-Score)** | Proyecto que reúne señales de varias fuentes abiertas para estimar la exposición pública. |
+| **[Portfolio](https://dr3wh4k.github.io/)** | Mi web personal y un punto de entrada a lo que estoy construyendo. |
+
+## Actividad en GitHub
 
 <p align="center">
-  <a href="https://tryhackme.com/p/dr3wh4k">
-    <img src="https://img.shields.io/badge/-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+  <a href="https://github.com/dr3wh4k?tab=repositories"><img src="https://raw.githubusercontent.com/dr3wh4k/dr3wh4k/profile-assets/stats.svg" width="100%" alt="Estadísticas públicas de dr3wh4k: repositorios, estrellas, seguidores y forks"></a>
+</p>
+
+### Serpiente de contribuciones
+
+<p align="center">
+  <a href="https://github.com/dr3wh4k#contribution-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dr3wh4k/dr3wh4k/profile-assets/snake-dark.svg">
+      <img src="https://raw.githubusercontent.com/dr3wh4k/dr3wh4k/profile-assets/snake.svg" width="100%" alt="Serpiente animada que recorre el calendario de contribuciones de dr3wh4k">
+    </picture>
   </a>
-  <a href="https://www.linkedin.com/in/andreusanchezferre/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  
 </p>
 
----
+<details>
+  <summary>Cómo se generan las estadísticas y la animación</summary>
 
-## `$ ls projects/ --tree`
+  Las cifras se calculan a partir de mis repositorios públicos y mi perfil de GitHub. La serpiente recorre mi calendario de contribuciones. [GitHub Actions](https://github.com/dr3wh4k/dr3wh4k/actions/workflows/perfil.yml) actualiza las imágenes diariamente.
 
-<table>
-  <tr>
-    <td>🔐</td>
-    <td><b><a href="https://github.com/dr3wh4k/CTF-writeups">CTF-writeups</a></b><br>Writeups de máquinas y retos de TryHackMe, HackTheBox y más.</td>
-  </tr>
-  <tr>
-    <td>🌐</td>
-    <td><b><a href="https://github.com/dr3wh4k/dr3wh4k.github.io">dr3wh4k.github.io</a></b><br>Mi sitio personal.</td>
-  </tr>
-</table>
+</details>
 
----
+## Herramientas
 
-<div align="center">
-
-```
-[+] Conexión establecida. Gracias por pasarte por aquí.
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003B00,100:0D1117&height=120&section=footer" width="100%" alt="" />
-
-</div>
+**Código** · `Python` `Bash` `C`  
+**Seguridad y redes** · `Burp Suite` `Wireshark` `Nmap` `Metasploit`  
+**Entorno** · `Kali Linux` `Linux` `Docker` `Git`

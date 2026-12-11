@@ -37,10 +37,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=%230b814f&color_dots=%23e9f4ed,%23b1eac9,%2360d795,%2327b96a,%2310864b
-            dist/snake-dark.svg?color_snake=%23b6ff4b&color_dots=%23182421,%2316523a,%23158d55,%2329cc76,%2365ffa3
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+            dist/snake.svg?palette=github-light&color_snake=#d51957&color_dots=#eee7f6,#d9bcff,#ba8bf4,#9950e8,#7330c9
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff527d&color_dots=#231a35,#47276b,#6936a4,#9958ec,#c997ff
       - name: Publicar las imágenes
         run: |
           mv dist "$RUNNER_TEMP/profile-images"
