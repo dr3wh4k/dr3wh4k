@@ -25,17 +25,15 @@
 
 ---
 
-### `$ cat about.txt`
+## `$ cat about.txt`
 
-```
 Estudiante de ciberseguridad enfocado en pentesting y CTFs.
 Me gusta entender cómo se rompen los sistemas para aprender a defenderlos.
 Documento mis writeups y proyectos aquí mismo.
-```
 
 ---
 
-### `$ ls skills/ -la`
+## `$ ls skills/ -la`
 
 <p align="center">
   <b>Lenguajes</b><br>
@@ -62,7 +60,7 @@ Documento mis writeups y proyectos aquí mismo.
 
 ---
 
-### `$ ./connect.sh`
+## `$ ./connect.sh`
 
 <p align="center">
   <a href="https://tryhackme.com/p/dr3wh4k">
@@ -76,7 +74,7 @@ Documento mis writeups y proyectos aquí mismo.
 
 ---
 
-### `$ ls projects/ --tree`
+## `$ ls projects/ --tree`
 
 <table>
   <tr>
