@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="dr3wh4k · Ciberseguridad, CTF y desarrollo">
+  <img src="./assets/banner.svg" width="100%" alt="Andreu · Ciberseguridad y CTF">
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@ Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF,
 ## Actividad en GitHub
 
 <p align="center">
-  <a href="https://github.com/dr3wh4k?tab=repositories"><img src="https://raw.githubusercontent.com/dr3wh4k/dr3wh4k/profile-assets/stats.svg" width="100%" alt="Estadísticas públicas de dr3wh4k: repositorios, estrellas, seguidores y forks"></a>
+  <img width="450" src="https://readme-stats-fast.vercel.app/api?username=dr3wh4k&amp;show_icons=true&amp;locale=es&amp;theme=transparent" alt="Estadísticas de GitHub de dr3wh4k">
 </p>
 
 ### Serpiente de contribuciones
@@ -45,9 +45,9 @@ Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF,
 </p>
 
 <details>
-  <summary>Cómo se generan las estadísticas y la animación</summary>
+  <summary>Cómo se genera la animación</summary>
 
-  Las cifras se calculan a partir de mis repositorios públicos y mi perfil de GitHub. La serpiente recorre mi calendario de contribuciones. [GitHub Actions](https://github.com/dr3wh4k/dr3wh4k/actions/workflows/perfil.yml) actualiza las imágenes diariamente.
+  La serpiente recorre mi calendario de contribuciones. [GitHub Actions](https://github.com/dr3wh4k/dr3wh4k/actions/workflows/perfil.yml) actualiza la animación diariamente.
 
 </details>
 
