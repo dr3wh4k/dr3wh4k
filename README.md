@@ -57,11 +57,16 @@ Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF,
 
 <img src="https://skillicons.dev/icons?i=python,bash,c,vscode,git,github" height="48" alt="Python, Bash, C, Visual Studio Code, Git y GitHub" />
 
+### Desarrollo web y APIs
+
+<img src="https://skillicons.dev/icons?i=html,css,js,postman" height="48" alt="HTML, CSS, JavaScript y Postman" />
+
 ### SQL y bases de datos
 
 <p>
   <img src="https://img.shields.io/badge/SQL-5631A0?style=for-the-badge&amp;logoColor=white" height="35" alt="SQL" />
   <img src="https://skillicons.dev/icons?i=mysql,postgres" height="48" alt="MySQL y PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-075C83?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" height="29" alt="SQLite" />
 </p>
 
 ### Pentesting y redes
@@ -71,8 +76,14 @@ Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF,
   <img src="https://img.shields.io/badge/Wireshark-1769A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" height="29" alt="Wireshark" />
   <a href="https://nmap.org/" title="Nmap"><img src="https://nmap.org/images/nmap-logo-64px.png" width="32" height="32" alt="Nmap" /></a>
   <img src="https://img.shields.io/badge/Metasploit-2357B2?style=for-the-badge&amp;logo=metasploit&amp;logoColor=white" height="29" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/cURL-285E88?style=for-the-badge&amp;logo=curl&amp;logoColor=white" height="29" alt="cURL" />
+  <img src="https://img.shields.io/badge/OpenSSL-8F1836?style=for-the-badge&amp;logo=openssl&amp;logoColor=white" height="29" alt="OpenSSL" />
+  <a href="https://ghidra-sre.org/" title="Ghidra"><img src="https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/master/GhidraDocs/GhidraClass/Intermediate/Images/GhidraLogo64.png" width="32" height="32" alt="Ghidra" /></a>
 </p>
 
 ### Sistemas y automatización
 
-<img src="https://skillicons.dev/icons?i=kali,linux,docker,githubactions" height="48" alt="Kali Linux, Linux, Docker y GitHub Actions" />
+<p>
+  <img src="https://skillicons.dev/icons?i=kali,linux,debian,ubuntu,docker,githubactions" height="48" alt="Kali Linux, Linux, Debian, Ubuntu, Docker y GitHub Actions" />
+  <img src="https://img.shields.io/badge/VirtualBox-285A90?style=for-the-badge&amp;logo=virtualbox&amp;logoColor=white" height="29" alt="VirtualBox" />
+</p>
