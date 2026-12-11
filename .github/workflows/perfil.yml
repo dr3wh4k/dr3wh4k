@@ -1,11 +1,10 @@
-name: Actualizar estadísticas y serpiente
+name: Actualizar la serpiente de contribuciones
 
 on:
   push:
     branches: [main]
     paths:
       - .github/workflows/perfil.yml
-      - scripts/profile_stats.py
   schedule:
     - cron: '23 4 * * *'
   workflow_dispatch:
@@ -23,15 +22,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
-      - name: Generar estadísticas públicas
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PROFILE_LOGIN: ${{ github.repository_owner }}
-        run: |
-          mkdir -p dist
-          gh api "users/$PROFILE_LOGIN" > "$RUNNER_TEMP/profile.json"
-          gh api --paginate --slurp "users/$PROFILE_LOGIN/repos?type=owner&per_page=100" > "$RUNNER_TEMP/repos.json"
-          python3 scripts/profile_stats.py "$RUNNER_TEMP/profile.json" "$RUNNER_TEMP/repos.json" dist/stats.svg
+      - name: Preparar la carpeta de imágenes
+        run: mkdir -p dist
       - name: Generar la serpiente de contribuciones
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09bd # v3.5.0
         with:
@@ -49,7 +41,7 @@ jobs:
             git switch --orphan profile-assets
           fi
           cp "$RUNNER_TEMP"/profile-images/*.svg .
-          git add -- stats.svg snake.svg snake-dark.svg
+          git add -- snake.svg snake-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi

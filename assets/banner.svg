@@ -1,60 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title description">
-  <title id="title">dr3wh4k</title>
-  <desc id="description">Cabecera de terminal con un radar animado en violeta y rojo frambuesa.</desc>
+  <title id="title">Andreu · Ciberseguridad y CTF</title>
+  <desc id="description">Cabecera abstracta en violeta eléctrico y frambuesa, con ondas y destellos animados.</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#110923"/>
-      <stop offset="1" stop-color="#1b0b25"/>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#361185"/>
+      <stop offset=".48" stop-color="#6318b5"/>
+      <stop offset="1" stop-color="#ae124d"/>
     </linearGradient>
-    <linearGradient id="accent" x2="1" y1="0.5" y2="0.5">
-      <stop stop-color="#bd92ff"/>
-      <stop offset="1" stop-color="#ff527d"/>
+    <linearGradient id="ribbon" x1="0" x2="1" y1=".2" y2=".8">
+      <stop stop-color="#aa44ff"/>
+      <stop offset=".53" stop-color="#f42ad1"/>
+      <stop offset="1" stop-color="#ff4c63"/>
     </linearGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M22 0H0V22" fill="none" stroke="#ad80f5" stroke-opacity=".16"/>
-    </pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="998" height="318" rx="22"/></clipPath>
+    <radialGradient id="glow">
+      <stop stop-color="#ff6586" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff6586" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1000" height="320" rx="26"/></clipPath>
+    <path id="spark" d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/>
     <style>
-      .sweep { transform-origin: 785px 176px; animation: sweep 6s linear infinite; }
-      .signal { animation: pulse 2.4s ease-in-out infinite; }
-      .cursor { animation: pulse 1.3s ease-in-out infinite; }
-      @keyframes sweep { to { transform: rotate(360deg); } }
-      @keyframes pulse { 50% { opacity: .35; } }
-      @media (prefers-reduced-motion: reduce) { .sweep, .signal, .cursor { animation: none; } }
+      .flow { animation: flow 8s ease-in-out infinite alternate; }
+      .glow { animation: glow 5s ease-in-out infinite alternate; }
+      .spark { animation: glow 3s ease-in-out infinite alternate; }
+      @keyframes flow { to { transform: translate(-16px,-17px); } }
+      @keyframes glow { from { opacity: .48; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .flow,.glow,.spark { animation: none; } }
     </style>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1000" height="320" fill="url(#background)"/>
-    <rect x="650" y="48" width="350" height="272" fill="url(#grid)"/>
-    <path d="M595 320l93-272M613 320l93-272M915 320l85-249" fill="none" stroke="#a678f0" stroke-opacity=".24"/>
-    <rect width="1000" height="48" fill="#1e1234"/>
-    <path d="M0 48H1000" stroke="url(#accent)" stroke-opacity=".55"/>
-    <circle cx="27" cy="24" r="5" fill="#ff527d"/>
-    <circle cx="45" cy="24" r="5" fill="#b482ff"/>
-    <circle cx="63" cy="24" r="5" fill="#6b4c91"/>
-    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
-      <text x="85" y="29" fill="#dfcefb" font-size="15">~/perfil</text>
-      <text x="54" y="117" fill="#d0afff" font-size="23">$ whoami</text>
-      <text x="48" y="202" fill="url(#accent)" font-size="81" font-weight="800" letter-spacing="-5">dr3wh4k</text>
-      <rect class="cursor" x="414" y="180" width="14" height="22" rx="2" fill="#ff527d"/>
-      <text x="54" y="256" fill="#f3eafd" font-size="23">Ciberseguridad · CTF · Desarrollo</text>
+    <ellipse class="glow" cx="929" cy="135" rx="330" ry="260" fill="url(#glow)"/>
+    <g class="flow">
+      <path d="M625 354C794 323 669 175 822 143C918 124 1026 63 1026-42" fill="none" stroke="#f3a5ff" stroke-opacity=".44" stroke-width="2"/>
+      <path d="M671 370C858 294 718 199 866 154C961 125 1036 85 1054-39" fill="none" stroke="url(#ribbon)" stroke-width="67"/>
+      <path d="M680 369C865 297 733 202 869 155C956 125 1038 86 1056-39" fill="none" stroke="#ffd0ec" stroke-opacity=".57" stroke-width="2"/>
+      <path d="M712 383C895 312 773 237 904 177C991 138 1046 103 1074-20" fill="none" stroke="#ffe0f4" stroke-opacity=".35" stroke-width="1.5"/>
+      <path d="M-23 289C45 291 99 341 202 332" fill="none" stroke="#ad45f6" stroke-opacity=".8" stroke-width="24"/>
     </g>
-    <g fill="none" stroke="#a978fa">
-      <circle cx="785" cy="176" r="94" stroke-opacity=".6"/>
-      <circle cx="785" cy="176" r="68" stroke-opacity=".37"/>
-      <circle cx="785" cy="176" r="42" stroke-opacity=".37"/>
-      <path d="M676 176h218M785 67v218" stroke-opacity=".34"/>
-      <path d="M676 101V75h26m166 0h26v26m0 150v26h-26m-166 0h-26v-26" stroke-width="2"/>
+    <g fill="#ffe4f9">
+      <use class="spark" href="#spark" transform="translate(740 91)"/>
+      <use href="#spark" transform="translate(931 49) scale(.5)"/>
+      <use class="spark" href="#spark" transform="translate(937 239) scale(.8)"/>
+      <use href="#spark" transform="translate(633 248) scale(.55)"/>
+      <circle cx="850" cy="57" r="3" opacity=".8"/>
+      <circle cx="884" cy="267" r="4" opacity=".8"/>
     </g>
-    <g class="sweep">
-      <path d="M785 176L879 176A94 94 0 0 0 852 110Z" fill="#a972ff" fill-opacity=".29"/>
-      <path d="M785 176h94" stroke="#ca9fff" stroke-width="2"/>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <rect x="69" y="71" width="126" height="34" rx="17" fill="#24084b" fill-opacity=".72"/>
+      <text x="132" y="94" fill="#f3d9ff" font-size="17" font-weight="650" text-anchor="middle" letter-spacing="1">@dr3wh4k</text>
+      <text x="63" y="207" fill="#fff6ff" font-size="105" font-weight="800" letter-spacing="-5">Andreu</text>
+      <text x="70" y="259" fill="#fff1fb" font-size="27" font-weight="550">Ciberseguridad y CTF</text>
     </g>
-    <g class="signal" fill="#ff527d">
-      <circle cx="759" cy="130" r="5"/><circle cx="830" cy="196" r="4"/>
-      <circle cx="759" cy="130" r="11" fill="none" stroke="#ff527d" opacity=".55"/>
-    </g>
-    <circle cx="785" cy="176" r="4" fill="#f0deff"/>
   </g>
-  <rect x="1" y="1" width="998" height="318" rx="22" fill="none" stroke="url(#accent)" stroke-opacity=".78" stroke-width="2"/>
 </svg>
