@@ -1,0 +1,59 @@
+name: Actualizar estadísticas y serpiente
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/perfil.yml
+      - scripts/profile_stats.py
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recursos-del-perfil
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Generar estadísticas públicas
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          gh api "users/$PROFILE_LOGIN" > "$RUNNER_TEMP/profile.json"
+          gh api --paginate --slurp "users/$PROFILE_LOGIN/repos?type=owner&per_page=100" > "$RUNNER_TEMP/repos.json"
+          python3 scripts/profile_stats.py "$RUNNER_TEMP/profile.json" "$RUNNER_TEMP/repos.json" dist/stats.svg
+      - name: Generar la serpiente de contribuciones
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09bd # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#d51957&color_dots=#eee7f6,#d9bcff,#ba8bf4,#9950e8,#7330c9
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff527d&color_dots=#231a35,#47276b,#6936a4,#9958ec,#c997ff
+      - name: Publicar las imágenes
+        run: |
+          mv dist "$RUNNER_TEMP/profile-images"
+          if git ls-remote --exit-code origin refs/heads/profile-assets; then
+            git fetch --no-tags origin refs/heads/profile-assets
+            git switch -c profile-assets FETCH_HEAD
+          else
+            git switch --orphan profile-assets
+          fi
+          cp "$RUNNER_TEMP"/profile-images/*.svg .
+          git add -- stats.svg snake.svg snake-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Actualizar imágenes del perfil'
+          git push origin HEAD:refs/heads/profile-assets
