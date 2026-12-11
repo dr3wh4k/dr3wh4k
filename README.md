@@ -53,6 +53,22 @@ Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF,
 
 ## Herramientas
 
-**Código** · `Python` `Bash` `C`  
-**Seguridad y redes** · `Burp Suite` `Wireshark` `Nmap` `Metasploit`  
-**Entorno** · `Kali Linux` `Linux` `Docker` `Git`
+### Programación
+
+<img src="https://skillicons.dev/icons?i=python,bash,c,vscode,git,github" height="48" alt="Python, Bash, C, Visual Studio Code, Git y GitHub" />
+
+### SQL y bases de datos
+
+<img src="https://img.shields.io/badge/SQL-5631A0?style=for-the-badge&amp;logoColor=white" height="35" alt="SQL" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres" height="48" alt="MySQL y PostgreSQL" />
+
+### Pentesting y redes
+
+<img src="https://img.shields.io/badge/Burp%20Suite-C44618?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" height="29" alt="Burp Suite" />
+<img src="https://img.shields.io/badge/Wireshark-1769A7?style=for-the-badge&amp;logo=wireshark&amp;logoColor=white" height="29" alt="Wireshark" />
+<a href="https://nmap.org/" title="Nmap"><img src="https://nmap.org/images/nmap-logo-64px.png" width="32" height="32" alt="Nmap" /></a>
+<img src="https://img.shields.io/badge/Metasploit-2357B2?style=for-the-badge&amp;logo=metasploit&amp;logoColor=white" height="29" alt="Metasploit" />
+
+### Sistemas y automatización
+
+<img src="https://skillicons.dev/icons?i=kali,linux,docker,githubactions" height="48" alt="Kali Linux, Linux, Docker y GitHub Actions" />
