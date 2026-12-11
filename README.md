@@ -33,7 +33,7 @@ Soy estudiante de **ciberseguridad**. Practico pentesting en laboratorios y CTF,
   <img width="450" src="https://readme-stats-fast.vercel.app/api?username=dr3wh4k&amp;show_icons=true&amp;locale=es&amp;theme=transparent" alt="Estadísticas de GitHub de dr3wh4k">
 </p>
 
-### Serpiente de contribuciones
+### Sanke
 
 <p align="center">
   <a href="https://github.com/dr3wh4k#contribution-activity">
