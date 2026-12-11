@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title description">
-  <title id="title">dr3wh4k · Ciberseguridad y CTF</title>
+  <title id="title">dr3wh4k</title>
   <desc id="description">dr3wh4k en letras tridimensionales sobre ondas animadas en violeta eléctrico y frambuesa.</desc>
   <defs>
     <linearGradient id="wordmark-face" x1="0" x2="0" y1="0" y2="1">
@@ -10,7 +10,7 @@
     <filter id="wordmark-shadow" x="-.18" y="-.45" width="1.36" height="2.1" color-interpolation-filters="sRGB">
       <feGaussianBlur stdDeviation="9"/>
     </filter>
-    <text id="wordmark" x="491" y="185" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="124" font-weight="850" letter-spacing="-6">dr3wh4k</text>
+    <text id="wordmark" x="491" y="201" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="140" font-weight="850" letter-spacing="-6">dr3wh4k</text>
     <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
       <stop stop-color="#361185"/>
       <stop offset=".48" stop-color="#6318b5"/>
@@ -47,7 +47,7 @@
       <path d="M-23 289C45 291 99 341 202 332" fill="none" stroke="#ad45f6" stroke-opacity=".8" stroke-width="24"/>
     </g>
     <g fill="#ffe4f9">
-      <use class="spark" href="#spark" transform="translate(740 91)"/>
+      <use class="spark" href="#spark" transform="translate(790 80)"/>
       <use href="#spark" transform="translate(931 49) scale(.5)"/>
       <use class="spark" href="#spark" transform="translate(937 239) scale(.8)"/>
       <use href="#spark" transform="translate(633 248) scale(.55)"/>
@@ -66,7 +66,6 @@
       <use href="#wordmark" x="4" y="4" fill="#bf39b6" stroke="#bf39b6" stroke-width="2.6" stroke-linejoin="round"/>
       <use href="#wordmark" x="2" y="2" fill="#d447c5" stroke="#d447c5" stroke-width="2.6" stroke-linejoin="round"/>
       <use href="#wordmark" fill="url(#wordmark-face)" stroke="#fff1ff" stroke-width="1.6" stroke-linejoin="round" paint-order="stroke fill"/>
-      <text x="500" y="251" text-anchor="middle" fill="#fff1fb" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="550">Ciberseguridad y CTF</text>
     </g>
   </g>
 </svg>
