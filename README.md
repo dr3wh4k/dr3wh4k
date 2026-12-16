@@ -40,9 +40,16 @@ Resoluciones y apuntes de retos en entornos de práctica como TryHackMe y Hack T
 
 ## Contribuciones
 
+[Ver historial de contribuciones en GitHub](https://github.com/dr3wh4k#contribution-activity)
+
+<details>
+  <summary>Ver la animación del calendario</summary>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dr3wh4k/dr3wh4k/profile-assets/snake-dark.svg">
     <img src="https://raw.githubusercontent.com/dr3wh4k/dr3wh4k/profile-assets/snake.svg" width="100%" alt="Serpiente animada sobre mi calendario de contribuciones de GitHub">
   </picture>
 </p>
+
+</details>
